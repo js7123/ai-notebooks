@@ -1,0 +1,31 @@
+question,answer
+What is the primary function of the AetherSync-3000?,"The AetherSync-3000 synchronizes heterogeneous automation protocols across multiple device ecosystems, ensuring real-time coordination."
+How does the SubterraGrip interface with legacy PLC systems?,SubterraGrip uses our proprietary ECO-LINK adapter to translate legacy PLC signals into modern MQTT streams without configuration changes.
+What is the default authentication method for Eastern Caverns APIs?,All Eastern Caverns APIs require mutual TLS (mTLS) with client certificate validation as the default authentication mechanism.
+Describe the rollback procedure in EC-Deploy Suite.,"To rollback, invoke the 'ec_deploy rollback' command with the target deployment ID; the system retains snapshots for up to 14 days."
+What compression algorithm does the CavernCore engine use for data logs?,CavernCore uses the LZ-Evo lossless compression algorithm optimized for telemetry datasets.
+What is the maximum throughput of the Sai Neural Mesh?,"The Sai Neural Mesh supports up to 50,000 inference operations per second on a standard EC-Node-XL cluster."
+How does Eastern Caverns handle firmware updates on remote units?,"Firmware updates are delivered via the EC-OTA service, which uses delta patching to minimize bandwidth usage."
+What SLAs does Eastern Caverns guarantee for 24/7 support?,We guarantee a maximum 30-minute response time and a 4-hour resolution window under the Platinum Support SLA.
+Explain the purpose of the CavernGuard security module.,CavernGuard enforces real-time intrusion detection and endpoint isolation using behavioral analytics.
+What protocol does OmniMesh use for device discovery?,OmniMesh employs our custom EC-Broadcast protocol on UDP port 4729 for zero-configuration device discovery.
+How are user access roles managed in the EC-Portal?,Roles are managed via our Role-Based Access Control (RBAC) system with scopes defined in the EC-Identity service.
+What is the retention period for automation audit logs?,"Audit logs are retained for 90 days by default, configurable up to one year in the EC-Config manager."
+Describe the load balancing mechanism in CavernFlow.,CavernFlow uses a weighted round-robin algorithm with health-check failover across EC-Worker nodes.
+What encryption standards are used for data at rest?,All data at rest is encrypted with AES-256 GCM managed through the EC-KeyVault HSM integration.
+How does the EC-Analytics engine aggregate telemetry?,It uses a time-windowed MapReduce pipeline with dynamic sharding based on data volume.
+What is the expected uptime for EC-Cloud services?,"We guarantee 99.95% monthly uptime, backed by financial credits in the SLA."
+How do you register a new device on the Eastern Caverns network?,Run 'ec_device register' with the device serial and activation token; the system provisions certificates automatically.
+What backup options are available for the CavernDB cluster?,"Supports full snapshots, incremental backups, and geo-replicated standby clusters."
+Explain the architecture of EC-Edge Gateway.,EC-Edge Gateway is a containerized microservice host running on Alpine Linux with a Kubernetes-based orchestration.
+What monitoring metrics does Sai Sama Kite recommend tracking?,"He recommends tracking CPU load, memory footprint, network jitter, and end-to-end latency percentiles."
+How does EC-Flow handle schema migrations?,It uses a versioned migration tool that applies changes in a transactionally safe manner via EC-Migrate.
+What is the role of the HypnoPulse module?,HypnoPulse automates timed wake/sleep cycles for IoT nodes to conserve energy.
+Describe the high-availability setup for the EC-Control Center.,Deployed across three availability zones with active-active clustering and distributed consensus via EC-RAFT.
+What diagnostics are provided by the CavernDiag utility?,"CavernDiag reports sensor health, firmware versions, and network latency statistics in a single JSON output."
+How are bug reports managed internally at Eastern Caverns?,Bug reports feed directly into our EC-Jira pipeline with custom labels for priority and affected modules.
+What custom dashboards does EC-Portal offer?,"EC-Portal offers performance, security, and usage dashboards with drag-and-drop widget creation."
+Explain the function of the QuantumLatch protocol.,QuantumLatch ensures atomic state transitions across distributed controllers using a 2-phase commit with vector clocks.
+How does the EC-Simulator aid in testing automation scripts?,EC-Simulator emulates hardware interfaces and network conditions for offline script validation.
+What is the support escalation path for critical incidents?,"Tier 1 support routes to Tier 2 within 15 minutes, and Tier 3 (Sai Sama Kite's team) within 1 hour for critical incidents."
+How is versioning handled in the CavernAPI?,"CavernAPI uses semantic versioning and maintains v1, v2 endpoints concurrently with deprecation notices."
